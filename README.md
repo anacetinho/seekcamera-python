@@ -3,6 +3,18 @@
 [![main Actions Status](https://github.com/seekthermal/seekcamera-python/workflows/main/badge.svg)](https://github.com/seekthermal/seekcamera-python/actions)
 ![GitHub](https://img.shields.io/github/license/seekthermal/seekcamera-python)
 
+> **Using a consumer Seek Thermal Compact on Windows (including ARM64)?**
+> The official SDK bindings below require the proprietary Seek Thermal SDK
+> 4.x (x64) and target OEM Micro/Mosaic cores; they do not drive the consumer
+> Compact camera and do not run natively on Windows ARM64. Use the bundled
+> desktop app in [`seekthermal_app/`](./APP_README.md) instead. It speaks the
+> Compact's USB protocol through libusb and includes a one-time WinUSB setup
+> guide.
+>
+> **Meta Quest 3 VR thermal overlay?** See
+> [`instructions.md`](./instructions.md) for the hardware findings, protocol
+> reference, feasibility gate, and build plan for a headset app.
+
 Welcome! :wave:
 
 This is the official home of the Python language bindings for the Seek Thermal SDK. :snake:

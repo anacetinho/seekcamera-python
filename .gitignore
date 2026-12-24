@@ -130,3 +130,6 @@ dmypy.json
 
 # VSCode
 .vscode/
+
+# Seek Thermal Viewer local outputs
+captures/
